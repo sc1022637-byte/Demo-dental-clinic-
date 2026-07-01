@@ -1,0 +1,6 @@
+{
+  "name": "Premium Dentist Demo Website",
+  "description": "A premium, luxurious, and modern dental clinic demo website designed for professional healthcare presentations with high-fidelity animations, interactive widgets, and clean design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
